@@ -1,5 +1,8 @@
 # OpenTelemetry
 
+> [!IMPORTANT]
+> **This repository has been archived.** `Shuttle.Mediator.OpenTelemetry` is now developed in the [Shuttle.Mediator](https://github.com/Shuttle/Shuttle.Mediator) mono-repo, where it is released together with `Shuttle.Mediator` (from version 22.0.0). Please open issues and pull requests there.
+
 Adds OpenTelemetry-compatible metrics and tracing to `Shuttle.Mediator` by observing the `Sending`/`Sent` events already exposed on `MediatorOptions` — no changes are required to your participants.
 
 ## Installation
